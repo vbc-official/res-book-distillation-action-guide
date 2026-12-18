@@ -1,0 +1,17 @@
+{
+  "name": "res-book-distillation-action-guide",
+  "displayName": "Distilling Non-Fiction Books into Mental Models and Actionable Rules (Chắt lọc sách phi hư cấu thành mô hình tư duy và quy tắc hành động)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/res-book-distillation-action-guide",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Distilling Non-Fiction Books into Mental Models and Actionable Rules | Chắt lọc sách phi hư cấu thành mô hình tư duy và quy tắc hành động - Trích xuất luận điểm cốt lõi",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply res-book-distillation-action-guide (Chắt lọc sách phi hư cấu thành mô hình tư duy và quy tắc hành động) to my current task",
+    "Validate inputs and checklist for res-book-distillation-action-guide"
+  ]
+}
